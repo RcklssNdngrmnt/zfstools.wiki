@@ -1,3 +1,5 @@
+# **zfs-auto-snapshot mods for zfs property support**
+
 This is an experimental fork, inspired by an idea from zfsonlinux/zfs-auto-snapshot,
 to place the snapshot interval (yearly, monthly, daily, hourly, etc.) into a zfs property,
 instead of just being part of the snapshot name.
