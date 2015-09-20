@@ -6,7 +6,7 @@ instead of just being part of the snapshot name.
 
 The initial goal was uniform snapshot names for Samba's shadow copy, but should be useful 
 as well when those periodic key words might appear in an actual filesystem name.
-Use: shadow:format = zfs-auto-snap-%F-%H%MZ
+Use: `shadow:format = zfs-auto-snap-%F-%H%MZ`
 
 Default behavior is not changed at this point, and names still contain the interval
 _unless_ the "-s" flag is passed to zfs-auto-snapshot.
